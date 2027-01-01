@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Adnan Hossain Addro, Software Engineer</title>
+    <meta name="claude:search"
+        content="Personal portfolio of Adnan Hossain Addro, software engineer. A black-and-white, single-page editorial site with oversized typography, experience timeline, skills directory, project placeholders and a contact form.">
+    <meta name="description"
+        content="Adnan Hossain Addro is a software engineer working across full-stack development and exploring AI and machine learning.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Adnan Hossain Addro, Software Engineer">
+    <meta property="og:description" content="Building digital experiences and engineering scalable software.">
+    <meta name="twitter:card" content="summary">
+    <!-- Replace with your domain: <link rel="canonical" href="https://YOUR-DOMAIN/"> -->
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Adnan Hossain Addro","jobTitle":"Software Engineer"}</script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <style>
+        :root {
+            --k: #000;
+            --w: #fff;
+            --o: #F5F5F5;
+            --g: #777;
+            --l: #262626;
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0);
+            padding-bottom: env(safe-area-inset-bottom, 0);
+            color-scheme: dark
+        }
+
+        html {
+            scroll-padding-top: env(safe-area-inset-top, 0)
+        }
+
+        body {
+            background: var(--k);
+            color: var(--w);
+            font: 16px/1.6 Inter, system-ui, sans-serif;
+            overflow-x: clip
+        }
+
+        .d {
+            font-family: 'Space Grotesk', system-ui, sans-serif;
+            font-weight: 700;
+            letter-spacing: -.045em;
+            line-height: .95
+        }
+
+        .m {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: .75rem;
+            color: var(--g)
+        }
+
+        .h {
+            font-size: clamp(2.6rem, 7vw, 7rem);
+            max-width: 13ch
+        }
+
+        .s {
+            padding: clamp(5rem, 11vw, 10rem) clamp(1.25rem, 5vw, 5rem);
+            position: relative
+        }
+
+        .inv {
+            background: var(--o);
+            color: var(--k)
+        }
+
+        .inv .m {
+            color: #555
+        }
+
+        .row {
+            border-top: 1px solid var(--l)
+        }
+
+        .inv .row {
+            border-color: #bbb
+        }
+
+        :focus-visible {
+            outline: 2px solid currentColor;
+            outline-offset: 4px
+        }
+
+        .btn {
+            display: inline-flex;
+            gap: .75rem;
+            align-items: center;
+            border: 1px solid;
+            padding: 1rem 1.5rem;
+            font-weight: 500;
+            transition: background .3s, color .3s
+        }
+
+        .btn:hover {
+            background: var(--w);
+            color: var(--k)
+        }
+
+        .solid {
+            background: var(--w);
+            color: var(--k)
+        }
+
+        .solid:hover {
+            background: var(--k);
+            color: var(--w)
+        }
+
+        #nav {
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 30;
+            padding: env(safe-area-inset-top, 0) clamp(1.25rem, 5vw, 5rem) 0;
+            transition: background .4s;
+            border-bottom: 1px solid transparent
+        }
+
+        #nav.on {
+            background: #000;
+            border-color: var(--l)
+        }
+
+        .lk {
+            background: linear-gradient(currentColor, currentColor) 0 100%/0 1px no-repeat;
+            transition: background-size .3s
+        }
+
+        .lk:hover {
+            background-size: 100% 1px
+        }
+
+        #menu {
+            position: fixed;
+            inset: 0;
+            z-index: 25;
+            background: #000;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem
+        }
+
+        #menu.open {
+            display: flex
+        }
+
+        .name {
+            font-size: clamp(3.6rem, 17.5vw, 18rem);
+            line-height: .82
+        }
+
+        .ln {
+            display: block;
+            overflow: hidden;
+            padding-bottom: .04em
+        }
+
+        .ln>span {
+            display: block
+        }
+
+        .grid-bg {
+            background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), #161616 calc(25% - 1px) 25%)
+        }
+
+        .yr {
+            font-size: clamp(5rem, 14vw, 13rem);
+            color: transparent;
+            -webkit-text-stroke: 1px var(--w)
+        }
+
+        .list>li {
+            transition: opacity .3s, padding .3s
+        }
+
+        @media(hover:hover) {
+
+            .list:hover>li,
+            .list:focus-within>li {
+                opacity: .35
+            }
+
+            .list>li:hover,
+            .list>li:focus {
+                opacity: 1;
+                padding-left: 1rem
+            }
+
+            .more {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height .4s
+            }
+
+            li:hover .more,
+            li:focus .more {
+                max-height: 5rem
+            }
+        }
+
+        summary {
+            list-style: none;
+            cursor: pointer
+        }
+
+        summary::-webkit-details-marker {
+            display: none
+        }
+
+        details[open] .plus {
+            transform: rotate(45deg)
+        }
+
+        .plus {
+            transition: transform .3s
+        }
+
+        .tech span {
+            display: inline-block;
+            margin: 0 1.25rem .5rem 0;
+            color: #aaa;
+            transition: color .2s
+        }
+
+        .tech span:hover {
+            color: #fff;
+            text-decoration: underline
+        }
+
+        .shot {
+            aspect-ratio: 16/10;
+            border: 1px solid var(--l);
+            background: #111;
+            position: relative;
+            overflow: hidden
+        }
+
+        .shot::before,
+        .shot::after {
+            content: "";
+            position: absolute;
+            border: 1px solid #444;
+            transition: transform .7s
+        }
+
+        .shot::before {
+            inset: 12% 30% 12% 8%
+        }
+
+        .shot::after {
+            inset: 28% 8% 28% 52%;
+            background: #000
+        }
+
+        .shot:hover::before {
+            transform: translate(3%, -3%)
+        }
+
+        .shot:hover::after {
+            transform: translate(-5%, 4%)
+        }
+
+        .big {
+            font-size: clamp(2.5rem, 8vw, 8rem);
+            white-space: nowrap;
+            line-height: 1.1
+        }
+
+        .ol {
+            color: transparent;
+            -webkit-text-stroke: 1px #888
+        }
+
+        .field {
+            width: 100%;
+            background: transparent;
+            border: 0;
+            border-bottom: 1px solid #999;
+            padding: 1rem 0;
+            border-radius: 0
+        }
+
+        .field:focus {
+            outline: 0;
+            border-bottom: 3px solid #000
+        }
+
+        #cur {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 12px;
+            height: 12px;
+            margin: -6px;
+            border-radius: 50%;
+            background: #fff;
+            mix-blend-mode: difference;
+            pointer-events: none;
+            z-index: 50;
+            display: none;
+            transition: width .25s, height .25s, margin .25s
+        }
+
+        #cur.big-c {
+            width: 48px;
+            height: 48px;
+            margin: -24px
+        }
+    </style>
+</head>
+
+<body>
+    <div id="cur" aria-hidden="true"></div>
+    <header id="nav">
+        <nav class="flex items-center justify-between h-20" aria-label="Main">
+            <a href="#home" class="d text-2xl">ADDRO®</a>
+            <div class="hidden lg:flex gap-8 text-sm links"></div>
+            <span class="m hidden sm:block" style="color:inherit">● OPEN TO OPPORTUNITIES</span>
+            <button id="mb" class="lg:hidden m" style="color:#fff" aria-expanded="false"
+                aria-controls="menu">Menu</button>
+        </nav>
+    </header>
+    <div id="menu">
+        <div class="links d text-5xl flex flex-col gap-5"></div>
+        <p class="m mt-10">● OPEN TO OPPORTUNITIES</p>
+    </div>
+
+    <main>
+        <section id="home" class="s grid-bg flex flex-col justify-end"
+            style="min-height:100svh;padding-top:7rem;padding-bottom:3rem">
+            <div class="flex justify-between m mb-auto fade"><span>PORTFOLIO / 2027</span><span>Rangpur,
+                    Bangladesh</span></div>
+            <span class="m absolute right-3 top-1/3 hidden md:block" style="writing-mode:vertical-rl">Full-Stack /
+                Software Engineering / AI &amp; ML</span>
+            <h1 class="d name my-8" aria-label="Adnan Hossain Addro">
+                <span class="ln"><span>ADNAN</span></span><span class="ln text-right"><span>HOSSAIN</span></span><span
+                    class="ln"><span>ADDRO.</span></span>
+            </h1>
+            <div class="row pt-6 grid md:grid-cols-12 gap-6 fade">
+                <h2 class="d text-2xl md:col-span-3">SOFTWARE ENGINEER</h2>
+                <div class="md:col-span-5">
+                    <p>Building digital experiences, engineering scalable software, and exploring the future of
+                        intelligent systems.</p>
+                    <p class="m mt-3">Full-Stack Development / Software Engineering / AI &amp; ML</p>
+                </div>
+                <div class="md:col-span-4 flex flex-wrap gap-3 md:justify-end items-start"><a class="btn solid mag"
+                        href="#projects">Explore My Work</a><a class="btn mag" href="#contact">Let’s Connect</a></div>
+            </div>
+            <p class="m mt-8 fade">Scroll <span id="tick" class="inline-block">↓</span></p>
+        </section>
+
+        <section id="about" class="s row">
+            <p class="m mb-6">01 / ABOUT</p>
+            <h2 class="d h rv">Curiosity built the engineer I am becoming.</h2>
+            <div class="grid md:grid-cols-12 gap-8 mt-16">
+                <p class="md:col-span-5 d text-2xl" style="line-height:1.3;letter-spacing:-.02em">Hi, I’m Adnan Hossain
+                    Addro, 20. I’m a software engineer who genuinely loves coding, building things, and continuously
+                    learning software technologies.</p>
+                <div class="md:col-span-5 md:col-start-8 space-y-4 text-neutral-400">
+                    <p>I’m obsessed with understanding how software works, how systems are engineered, and how
+                        technology can solve real-world problems.</p>
+                    <p>My ambition is to become an elite software engineer and eventually work at Google as a Software
+                        Engineer.</p>
+                    <p>I believe becoming a great engineer is not about knowing every technology. It’s about
+                        understanding fundamentals, solving complex problems, building meaningful products, and never
+                        stopping learning.</p>
+                </div>
+            </div>
+            <div id="years" class="mt-24"></div>
+        </section>
+
+        <section id="experience" class="s inv">
+            <p class="m mb-6">02 / EXPERIENCE</p>
+            <h2 class="d h rv">Experience shaped by building and teaching.</h2>
+            <ol id="jobs" class="list mt-16"></ol>
+        </section>
+
+        <section id="mentorship" class="s">
+            <p class="m mb-6">03 / MENTORSHIP</p>
+            <h2 class="d h rv">Knowledge becomes valuable when shared.</h2>
+            <div class="grid md:grid-cols-12 gap-8 items-end mt-12">
+                <p class="d md:col-span-8" style="font-size:clamp(8rem,30vw,28rem);line-height:.8">130<span
+                        class="ol">+</span></p>
+                <div class="md:col-span-4 row pt-6">
+                    <h3 class="d text-3xl">Assistant Mentor</h3>
+                    <p class="m my-3">Inspired IT, Rangpur, Bangladesh<br>On-site, March 2025 – Present</p>
+                    <p>Mentored 130+ students through hands-on sessions, helping them build strong foundations in web
+                        development and practical problem-solving skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="expertise" class="s row">
+            <p class="m mb-6">04 / EXPERTISE</p>
+            <h2 class="d h rv">Tools, technologies &amp; engineering disciplines.</h2>
+            <p class="mt-6 max-w-xl text-neutral-400">A continuously evolving collection of technologies and concepts I
+                use, understand, and explore to build modern software.</p>
+            <div id="skills" class="mt-16"></div>
+        </section>
+
+        <section id="projects" class="s inv">
+            <p class="m mb-6">05 / SELECTED WORK</p>
+            <h2 class="d h rv">Things I’ve built. Things I’m building.</h2>
+            <p class="mt-6 max-w-xl">A selection of projects that reflect my approach to engineering, problem-solving,
+                and product development.</p>
+            <div id="work" class="mt-20 space-y-28"></div>
+        </section>
+
+        <section id="learning" class="s">
+            <p class="m mb-6">06 / LEARNING</p>
+            <h2 class="d h rv">Learning is a continuous process.</h2>
+            <ol id="courses" class="list mt-16"></ol>
+        </section>
+
+        <section id="exploring" class="s row overflow-hidden grid-bg">
+            <p class="m mb-6">07 / BEYOND THE STACK<br>CURRENTLY LEARNING / BUILDING / EXPLORING</p>
+            <h2 class="d h rv">Always exploring what comes next.</h2>
+            <p class="mt-6 mb-16">Software engineering never stands still. Neither do I.</p>
+            <ul id="next" class="d"></ul>
+        </section>
+
+        <section id="contact" class="s inv">
+            <p class="m mb-6">08 / LET’S CONNECT</p>
+            <h2 class="d h rv">Have an idea? Let’s build something meaningful.</h2>
+            <div class="grid md:grid-cols-12 gap-12 mt-16">
+                <div class="md:col-span-4">
+                    <p>I’m always interested in connecting with people, discussing technology, exploring opportunities,
+                        and building impactful software.</p>
+                    <dl class="mt-8 space-y-4">
+                        <div>
+                            <dt class="m">Email</dt>
+                            <dd>[your-email@example.com]</dd>
+                        </div>
+                        <div>
+                            <dt class="m">LinkedIn</dt>
+                            <dd>[your LinkedIn URL]</dd>
+                        </div>
+                        <div>
+                            <dt class="m">GitHub</dt>
+                            <dd>[your GitHub URL]</dd>
+                        </div>
+                    </dl>
+                </div>
+                <form id="form" class="md:col-span-7 md:col-start-6" novalidate>
+                    <label class="m block">Name<input class="field" name="name" autocomplete="name" required></label>
+                    <label class="m block mt-6">Email<input class="field" name="email" type="email" autocomplete="email"
+                            required></label>
+                    <label class="m block mt-6">Subject<input class="field" name="subject" required></label>
+                    <label class="m block mt-6">Message<textarea class="field" name="message" rows="4"
+                            required></textarea></label>
+                    <button class="btn mag mt-8" style="background:#000;color:#fff">SEND MESSAGE</button>
+                    <p id="status" class="mt-4" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="s" style="padding-bottom:3rem">
+        <p class="d rv" style="font-size:clamp(2.4rem,8.5vw,9rem)">ADNAN HOSSAIN ADDRO®</p>
+        <p class="mt-6">Designed with curiosity. Engineered with intention.</p>
+        <div class="row mt-12 pt-6 flex flex-wrap gap-6 justify-between text-sm">
+            <div class="links flex flex-wrap gap-5"></div><span class="m">Email, LinkedIn, GitHub: to be added</span>
+            <span class="m">© <span id="yr"></span></span><a href="#home" class="lk">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+    <script>
+        const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+        const fill = (id, arr, fn) => $(id).innerHTML = arr.map(fn).join('');
+
+        $$('.links').forEach(e => e.innerHTML = ['Home', 'About', 'Experience', 'Expertise', 'Projects', 'Contact'].map(n => `<a class="lk" href="#${n.toLowerCase()}">${n}</a>`).join(''));
+
+        fill('#years', [
+            ['2024', 'Frontend foundations', 'I started my coding journey, focused on frontend web development, and built projects to strengthen my practical knowledge.'],
+            ['2025', 'Full stack', 'I moved into backend development and completed my MERN journey with React, JavaScript, Node.js, Express.js and MongoDB. Then I expanded into Docker, GitHub Actions and CI/CD, AWS and cloud, system design, REST APIs, JWT and OAuth, SMTP and FTP, MVC, monolithic architecture, and Scrum workflows.'],
+            ['2026', 'Intelligent systems', 'I started exploring LLMs, prompt engineering, vector databases, RAG, LangChain, LangGraph, Python, NumPy, Pandas, PyTorch, machine learning and AI, while continuing to grow my full-stack skills.']],
+            ([y, t, p]) => `<article class="row grid md:grid-cols-12 gap-6 py-10 items-center"><p class="d yr md:col-span-7">${y}</p><div class="md:col-span-5"><h3 class="d text-3xl mb-3">${t}</h3><p class="text-neutral-400">${p}</p></div></article>`);
+
+        fill('#jobs', [
+            ['Frontend Web Developer, Intern', 'Inspired Digital', 'Rangpur', 'On-site', 'Jan 2025 – Mar 2025'],
+            ['Frontend Web Developer, Intern', 'SoftCode Loop', 'Rangpur', 'On-site', 'Apr 2025 – Sep 2025'],
+            ['Frontend Developer & UI/UX Designer', 'Britto Soft', 'Rangpur', 'Hybrid', 'Oct 2025 – Oct 2026'],
+            ['Software Engineer', 'Britto Soft', 'Rangpur', 'Hybrid', 'Oct 2026 – Dec 2026'],
+            ['Instructor', 'Job Bangla', 'Dhaka', 'Remote', 'Sep 2026 – Present']],
+            ([r, c, l, w, d]) => `<li tabindex="0" class="row py-8 grid md:grid-cols-12 gap-3"><p class="m md:col-span-3">${d}</p><div class="md:col-span-6"><h3 class="d text-3xl md:text-4xl">${r}</h3><div class="more"><p class="pt-3">${w} role in ${l}, Bangladesh</p></div></div><p class="md:col-span-3 md:text-right font-medium">${c}</p></li>`);
+
+        fill('#skills', Object.entries({
+            'Frontend Engineering': 'HTML, CSS, Bootstrap, JavaScript, React.js, shadcn/ui, DaisyUI, Tailwind CSS, TypeScript, Next.js, GSAP, Anime.js, Lenis, Locomotive Scroll, Barba.js, Redux, NextAuth.js, TanStack Query, Howler.js, Zustand, Responsive Web Design, SEO, Accessibility, Frontend Deployment, Vercel, Netlify, Cloudflare',
+            'Backend Engineering': 'Node.js, Express.js, TypeScript, REST API Development, GraphQL, WebSockets, Socket.io, Firebase, Appwrite, Supabase, JWT, OAuth 2.0, Authentication & Authorization, RBAC, Session Management, Rate Limiting, CORS, Helmet.js, API Security, Input Validation, Password Hashing, bcrypt, Argon2, MVC Architecture, Clean Architecture, Microservices, Serverless Architecture',
+            'Database & Data Management': 'PostgreSQL, MySQL, MongoDB, Firebase Firestore, Redis, SQLite, Prisma, Drizzle ORM, Mongoose, Sequelize, Database Design, Database Normalization, Database Migration, Database Indexing, Query Optimization, Database Backup & Recovery',
+            'Caching & Message Queues': 'Redis, BullMQ, RabbitMQ, Apache Kafka, Background Jobs, Event-Driven Architecture',
+            'Testing & Quality Assurance': 'Jest, Vitest, Mocha, Supertest, Playwright, Cypress, Selenium, Postman, Insomnia, Bruno, Unit Testing, Integration Testing, End-to-End Testing, API Testing, ESLint, Prettier, Husky',
+            'Deployment & DevOps': 'Docker, Docker Compose, GitHub Actions, GitLab CI/CD, Jenkins, AWS, Google Cloud Platform, Microsoft Azure, DigitalOcean, Vercel, Netlify, Railway, Render, Linux, Bash Scripting, Nginx, Apache, PM2, CI/CD Pipelines, SSH, Domain & DNS Management, SSL/TLS, Terraform, Infrastructure as Code',
+            'Monitoring & Observability': 'Sentry, Datadog, New Relic, Winston, Pino, Morgan, Prometheus, Grafana, AWS CloudWatch, OpenTelemetry, Application Monitoring, Error Tracking, Log Management, Distributed Tracing, Performance Monitoring, Health Checks, Uptime Monitoring',
+            'Software Engineering & Architecture': 'Git, GitHub, Data Structures & Algorithms, System Design, Software Design Patterns, Clean Code, SOLID Principles, Monolithic Architecture, Microservices Architecture, Scalable System Design, API Documentation, Swagger/OpenAPI, Performance Optimization, Security Best Practices'
+        }),
+            ([k, v], i) => `<details class="row" ${i ? '' : 'open'}><summary class="flex items-center gap-4 py-6"><span class="m">0${i + 1}</span><h3 class="d text-2xl md:text-5xl flex-1">${k}</h3><span class="plus text-3xl" aria-hidden="true">+</span></summary><p class="tech pb-8 md:pl-10">${v.split(', ').map(x => `<span>${x}</span>`).join('')}</p></details>`);
+
+        // PROJECTS: replace placeholders. Set img, live and code to show real media and links.
+        const projects = [1, 2, 3].map(n => ({ title: `Project title ${n}`, text: 'Placeholder: add a short description of a real project.', stack: 'Add technologies used', img: '', live: '', code: '' }));
+        const link = (u, t) => u ? `<a class="lk" href="${u}">${t} <i data-lucide="arrow-up-right" class="inline w-4"></i></a>` : `<span class="m">${t} link to be added</span>`;
+        fill('#work', projects, (p, i) => `<article class="grid md:grid-cols-12 gap-8 items-end"><div data-label="Preview" class="shot md:col-span-8 ${i % 2 ? 'md:order-2' : ''}">${p.img ? `<img src="${p.img}" alt="Screenshot of ${p.title}" loading="lazy" class="absolute inset-0 w-full h-full object-cover grayscale z-10">` : ''}</div><div class="md:col-span-4"><p class="d" style="font-size:8rem">0${i + 1}</p><h3 class="d text-4xl">${p.title}</h3><p class="my-4">${p.text}</p><p class="m mb-6">${p.stack}</p><p class="flex flex-wrap gap-5">${link(p.live, 'Live site')}${link(p.code, 'GitHub')}</p></div></article>`);
+
+        fill('#courses', [
+            ['Web Design (Frontend Development) with WordPress', 'Inspired IT', 2024, 'Course'],
+            ['Web Design and Development for Freelancing, Level 3', 'National Skills Development Authority (NSDA)', 2025, 'Certification'],
+            ['Full Stack Development with JavaScript', 'Ostad', 2025, 'Course'],
+            ['Programming with JavaScript', 'Meta', 2026, 'Course'],
+            ['Full Stack Development with MERN', 'Grameenphone Academy', 2026, 'Course'],
+            ['Software Engineer', 'HackerRank', 2026, 'Certification'],
+            ['Ultimate Foundation on C', 'Sheryians', 2026, 'Course']],
+            ([n, s, y, t], i) => `<li class="row py-6 grid grid-cols-12 gap-3"><span class="m col-span-2 md:col-span-1">0${i + 1}</span><div class="col-span-10 md:col-span-7"><h3 class="d text-2xl">${n}</h3><p class="text-neutral-400">${s}</p></div><p class="m col-start-3 col-span-10 md:col-span-4 md:text-right">${y}, ${t}</p></li>`);
+
+        fill('#next', ['Artificial Intelligence', 'Machine Learning', 'Large Language Models', 'LangChain + LangGraph', 'Retrieval-Augmented Generation', 'Vector Databases', 'AI-powered Applications', 'Scalable Software Architecture', 'Advanced System Design'], (t, i) => `<li class="big ${i % 2 ? 'ol' : ''}">${t}</li>`);
+
+        $('#yr').textContent = new Date().getFullYear();
+        window.lucide && lucide.createIcons();
+
+        let lenis;
+        const mb = $('#mb'), menu = $('#menu');
+        function setMenu(o) { menu.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Close' : 'Menu'; $('main').inert = $('footer').inert = o; document.body.style.overflow = o ? 'hidden' : ''; lenis && lenis[o ? 'stop' : 'start'](); if (o && window.gsap && !matchMedia('(prefers-reduced-motion:reduce)').matches) gsap.from('#menu a', { y: 40, opacity: 0, stagger: .06 }) }
+        mb.onclick = () => setMenu(!menu.classList.contains('open'));
+        addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); mb.focus() } });
+        addEventListener('resize', () => { if (innerWidth >= 1024 && menu.classList.contains('open')) setMenu(false) });
+        $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); setMenu(false); const t = $(a.getAttribute('href')); lenis ? lenis.scrollTo(t) : t.scrollIntoView(); t.tabIndex = -1; t.focus({ preventScroll: true }) }));
+        const nav = () => $('#nav').classList.toggle('on', scrollY > 40); addEventListener('scroll', nav, { passive: true }); nav();
+
+        // CONTACT: set ENDPOINT to your form service or API (POST, JSON) when self-hosting.
+        const ENDPOINT = '';
+        $('#form').onsubmit = async e => {
+            e.preventDefault(); const f = e.target, s = $('#status');
+            if (!f.checkValidity() || [...new FormData(f).values()].some(v => !v.trim())) { s.textContent = 'Fill in all four fields with a valid email address.'; return }
+            if (!ENDPOINT) { s.textContent = 'Message not sent: the form isn’t connected to an email service yet.'; return }
+            s.textContent = 'Sending…';
+            try { const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(f))) }); if (!r.ok) throw 0; f.reset(); s.textContent = 'Message sent.' }
+            catch { s.textContent = 'Message not sent. Check your connection and try again.' }
+        };
+
+        if (window.gsap && window.ScrollTrigger) {
+            gsap.registerPlugin(ScrollTrigger);
+            gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+                let raf;
+                if (window.Lenis) { lenis = new Lenis(); lenis.on('scroll', ScrollTrigger.update); raf = t => lenis.raf(t * 1000); gsap.ticker.add(raf); gsap.ticker.lagSmoothing(0) }
+                gsap.from('.ln>span', { yPercent: 110, duration: 1.1, stagger: .12, ease: 'power4.out' });
+                gsap.from('.fade', { opacity: 0, y: 20, delay: .5, stagger: .12 });
+                gsap.to('#tick', { y: 8, repeat: -1, yoyo: true });
+                $$('.rv').forEach(el => gsap.from(el, { clipPath: 'inset(0 0 100% 0)', y: 30, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' } }));
+                $$('.shot').forEach(el => gsap.from(el, { clipPath: 'inset(0 100% 0 0)', duration: 1.2, ease: 'power4.inOut', scrollTrigger: { trigger: el, start: 'top 80%' } }));
+                gsap.from('#jobs>li', { x: -30, opacity: 0, stagger: .1, clearProps: 'all', scrollTrigger: { trigger: '#jobs', start: 'top 80%' } });
+                $$('.big').forEach((el, i) => gsap.fromTo(el, { x: i % 2 ? -60 : 30 }, { x: i % 2 ? 30 : -60, ease: 'none', scrollTrigger: { trigger: '#exploring', scrub: true } }));
+                $$('details').forEach(d => d.ontoggle = () => { d.open && gsap.from(d.querySelectorAll('.tech span'), { opacity: 0, stagger: .01 }); ScrollTrigger.refresh() });
+                return () => { raf && gsap.ticker.remove(raf); lenis && lenis.destroy(); lenis = null }
+            });
+            gsap.matchMedia().add('(pointer:fine) and (prefers-reduced-motion: no-preference)', () => {
+                const c = $('#cur'); c.style.display = 'block';
+                const x = gsap.quickTo(c, 'x', { duration: .25 }), y = gsap.quickTo(c, 'y', { duration: .25 }), ac = new AbortController(), o = { signal: ac.signal };
+                addEventListener('pointermove', e => { x(e.clientX); y(e.clientY); c.classList.toggle('big-c', !!e.target.closest('a,button,summary,.shot')) }, o);
+                $$('.mag').forEach(b => { b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); gsap.to(b, { x: (e.clientX - r.left - r.width / 2) * .2, y: (e.clientY - r.top - r.height / 2) * .3 }) }, o); b.addEventListener('pointerleave', () => gsap.to(b, { x: 0, y: 0 }), o) });
+                return () => { ac.abort(); c.style.display = 'none' }
+            });
+        }
+    </script>
+</body>
+
+</html>
