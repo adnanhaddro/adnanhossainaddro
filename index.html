@@ -1,674 +1,499 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
 
-    <meta charset="UTF-8" />
+  <!-- Primary SEO -->
+  <title>Adnan Hossain Addro | Software Engineer & AI Developer</title>
 
-    <!-- Viewport -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Adnan Hossain Addro — software engineer specializing in full-stack development, AI/ML, AI agents, SaaS development, automation, and scalable software applications.">
 
-    <!-- Primary SEO -->
-    <title>Adnan Hossain Addro | Software Engineer & AI Developer</title>
-    
-    <link rel="icon" type="image/png" href="/assets/favicons/favicon.svg" media="(prefers-color-scheme: light)">
-    <link rel="icon" type="image/png" href="/assets/favicons/favicon.ico" media="(prefers-color-scheme: dark)">
+  <meta name="keywords"
+    content="Adnan Hossain Addro, Software Engineer, Full Stack Developer, AI Developer, Next.js Developer, AI Agents, FDE, SaaS Developer, Portfolio, Bangladesh Developer, Adnan Addro, addro">
 
-    <meta
-        name="description"
-        content="Portfolio of Adnan Hossain Addro — software engineer specializing in Next.js, AI agents, SaaS development, automation, and scalable web applications."
-    />
+  <meta name="author" content="Adnan Hossain Addro">
+  <meta name="creator" content="Adnan Hossain Addro">
 
-    <meta
-        name="keywords"
-        content="Adnan Hossain Addro, Software Engineer, Next.js Developer, AI Developer, FDE, SaaS Developer, Portfolio, Bangladesh Developer, Adnan Addro, adnan addro, addro"
-    />
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://adnanhaddro.me/">
 
-    <meta name="author" content="Adnan Hossain Addro" />
-    <meta name="creator" content="Adnan Hossain Addro" />
+  <!-- Google Search Console Verification -->
+  <meta name="google-site-verification" content="qanO3Nf7hHVaF3jjaa0V8riOVFusVTl9QYlsF39eLiE">
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://adnanhaddro.me/" />
+  <!-- Search Engine Indexing -->
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1">
 
-    <!-- Google Search Console Verification -->
-    <meta
-        name="google-site-verification"
-        content="qanO3Nf7hHVaF3jjaa0V8riOVFusVTl9QYlsF39eLiE"
-    />
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adnanhaddro.me/">
 
-    <!-- Robots -->
-    <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Adnan Hossain Addro | Software Engineer & AI Developer">
 
-    <meta
-        name="googlebot"
-        content="index, follow, max-image-preview:large, max-snippet:-1"
-    />
+  <meta property="og:description"
+    content="Building digital experiences, engineering scalable software, and exploring AI, intelligent systems, SaaS products, and automation.">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Adnan Hossain Addro Portfolio">
 
-    <meta
-        property="og:url"
-        content="https://adnanhaddro.me/"
-    />
+  <meta property="og:image" content="https://adnanhaddro.me/assets/images/og-image.png">
 
-    <meta
-        property="og:title"
-        content="Adnan Hossain Addro | Software Engineer & AI Developer"
-    />
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-    <meta
-        property="og:description"
-        content="Next.js, AI agents, SaaS products, automation, and scalable software engineering."
-    />
+  <meta property="og:image:alt" content="Adnan Hossain Addro — Software Engineer Portfolio">
 
-    <meta
-        property="og:site_name"
-        content="Adnan Hossain Addro Portfolio"
-    />
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
 
-    <meta
-        property="og:image"
-        content="https://adnanhaddro.me/assets/images/og-image.png"
-    />
+  <meta name="twitter:title" content="Adnan Hossain Addro | Software Engineer & AI Developer">
 
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+  <meta name="twitter:description"
+    content="Building digital experiences, engineering scalable software, and exploring AI, intelligent systems, and automation.">
 
-    <meta
-        property="og:image:alt"
-        content="Adnan Hossain Addro Portfolio"
-    />
+  <meta name="twitter:image" content="https://adnanhaddro.me/assets/images/og-image.png">
 
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image" />
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg">
 
-    <meta
-        name="twitter:title"
-        content="Adnan Hossain Addro | Software Engineer & AI Developer"
-    />
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
 
-    <meta
-        name="twitter:description"
-        content="Next.js, AI agents, SaaS products, automation, and scalable software engineering."
-    />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicons/favicon-96x96.png">
 
-    <meta
-        name="twitter:image"
-        content="https://adnanhaddro.me/assets/images/og-image.png"
-    />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
 
-    <!-- Favicon -->
-    <link
-        rel="icon"
-        type="image/png"
-        sizes="16x16"
-        href="./assets/favicons/favicon.ico"
-    />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link
-        rel="icon"
-        type="image/png"
-        sizes="32x32"
-        href="/assets/favicons/favicon-96x96.png"
-    />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
-    <link
-        rel="icon"
-        type="image/x-icon"
-        href="/assets/favicons/favicon.ico"
-    />
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
 
-    <!-- Apple Touch Icon -->
-    <link
-        rel="apple-touch-icon"
-        sizes="180x180"
-        href="/assets/favicons/apple-touch-icon.png"
-    />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/assets/css/styles.css">
 
-    <!-- Person Structured Data -->
-    <!-- Person Structured Data -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "@id": "https://adnanhaddro.me/#person",
-            "name": "Adnan Hossain Addro",
-            "alternateName": "Addro",
-            "url": "https://adnanhaddro.me/",
-            "image": "https://adnanhaddro.me/assets/images/og-image.png",
-            "jobTitle": "Software Engineer",
-            "description": "Software engineer, entrepreneur and founder specializing in Next.js, AI agents, SaaS development, automation, and scalable web applications.",
-            "worksFor": {
-                "@type": "Organization",
-                "@id": "https://kodeemlabs.com/#organization",
-                "name": "Kodeem Labs",
-                "url": "https://kodeemlabs.com/"
-            },
-            "knowsAbout": [
-                "Software Engineering",
-                "Web Development",
-                "Next.js",
-                "React",
-                "Node.js",
-                "SaaS Development",
-                "Artificial Intelligence",
-                "AI Agents",
-                "AI Automation",
-                "Workflow Automation",
-                "API Development"
-            ],
-            "sameAs": [
-                "https://www.linkedin.com/in/adnan-hossain-addro/",
-                "https://www.instagram.com/adnanh.addro",
-                "https://x.com/addro23",
-                "https://github.com/codebyaddro"
-            ]
-        }
+  <!-- Person Structured Data -->
+  <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://adnanhaddro.me/#person",
+        "name": "Adnan Hossain Addro",
+        "alternateName": "Addro",
+        "url": "https://adnanhaddro.me/",
+        "image": "https://adnanhaddro.me/assets/images/og-image.png",
+        "jobTitle": "Software Engineer",
+        "description": "Software engineer specializing in full-stack development, AI and machine learning, AI agents, SaaS development, automation, and scalable software applications.",
+        "worksFor": {
+            "@type": "Organization",
+            "@id": "https://kodeemlabs.com/#organization",
+            "name": "Kodeem Labs",
+            "url": "https://kodeemlabs.com/"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Rangpur",
+            "addressCountry": "BD"
+        },
+        "knowsAbout": [
+            "Software Engineering",
+            "Frontend Development",
+            "Backend Development",
+            "Full Stack Development",
+            "JavaScript",
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Node.js",
+            "PostgreSQL",
+            "MongoDB",
+            "Docker",
+            "System Design",
+            "SaaS Development",
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Large Language Models",
+            "AI Agents",
+            "LangChain",
+            "LangGraph",
+            "Retrieval-Augmented Generation",
+            "Vector Databases",
+            "AI Automation",
+            "API Development",
+            "Workflow Automation"
+        ],
+        "sameAs": [
+            "https://www.linkedin.com/in/adnan-hossain-addro/",
+            "https://www.instagram.com/adnanh.addro",
+            "https://x.com/addro23",
+            "https://github.com/codebyaddro"
+        ]
+    }
     </script>
 
-    <!-- =====================================================
-        FONTS
-    ====================================================== -->
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-    <!-- =====================================================
-        LOCOMOTIVE SCROLL
-    ====================================================== -->
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.css">
-    <link rel="stylesheet" href="./style.css">
+  <link rel="canonical" href="https://adnanhaddro.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 
 <body>
-
-    <!-- =====================================================
-        CUSTOM CURSOR
-    ====================================================== -->
-
-    <div class="cursor">
-        <span class="cursor-label">VIEW →</span>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header" id="topp">
+    <a class="brand" href="#home" aria-label="Addro home">ADDRO<span>®</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a
+        href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-right"><span class="availability"><i></i> OPEN TO OPPORTUNITIES</span><button class="menu-toggle"
+        aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span></button>
     </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-top"><span>ADDRO® / INDEX</span><button class="menu-close" aria-label="Close menu">CLOSE
+        ×</button></div>
+    <nav aria-label="Mobile navigation"><a href="#home">Home <small>00</small></a><a href="#about">About
+        <small>01</small></a><a href="#experience">Experience <small>02</small></a><a href="#expertise">Expertise
+        <small>04</small></a><a href="#projects">Projects <small>05</small></a><a href="#contact">Contact
+        <small>08</small></a></nav>
+    <p>SOFTWARE ENGINEER / RANGPUR, BANGLADESH</p>
+  </div>
 
-    <!-- =====================================================
-        PAGE
-    ====================================================== -->
+  <main>
+    <section class="hero section-dark" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-top mono"><span>PORTFOLIO / 2027</span><span>RANGPUR, BANGLADESH<br>25°44' N — 89°15' E</span>
+      </div>
+      <div class="hero-main">
+        <p class="eyebrow hero-kicker">SOFTWARE ENGINEER <span>—</span> BUILDER <span>—</span> LIFELONG LEARNER</p>
+        <h1 class="hero-name"><span>ADNAN</span><span>HOSSAIN</span><span class="last-name">ADDRO<span
+              class="period">.</span></span></h1>
+        <div class="hero-bottom">
+          <p class="hero-statement">Building digital experiences, engineering scalable software, and exploring the
+            future of intelligent systems.</p>
+          <div class="hero-actions"><a class="button button-light" href="#projects">EXPLORE MY WORK <span>↘</span></a><a
+              class="text-link" href="#contact">LET'S CONNECT <span>↗</span></a></div>
+        </div>
+      </div>
+      <div class="hero-side mono">FULL-STACK DEVELOPMENT<br>SOFTWARE ENGINEERING<br>AI &amp; MACHINE LEARNING</div>
+      <div class="hero-index mono">A / 001</div>
+    </section>
 
-    <main class="page" data-scroll-container>
+    <section class="section about-section" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span>THE PERSON BEHIND THE CODE</span></div>
+      <div class="about-heading-wrap">
+        <h2 class="display-heading">Curiosity built<br>the engineer <em>I am becoming.</em></h2>
+        <div class="about-stamp mono">EST.<br>2024</div>
+      </div>
+      <div class="about-content">
+        <div class="about-lead"><span class="mono tiny-label">A SHORT INTRODUCTION</span>
+          <p>Hi, I'm <strong>Adnan Hossain Addro.</strong> I'm a software engineer who genuinely loves coding, building
+            things, and continuously learning technologies related to software development.</p>
+        </div>
+        <div class="about-copy">
+          <p>I'm obsessed with understanding how software works, how systems are engineered, and how technology can
+            solve real-world problems. My ambition is to become an elite software engineer and eventually work at Google
+            as a Software Engineer.</p>
+          <p>I believe becoming a great engineer is not about knowing every technology. It's about understanding
+            fundamentals, solving complex problems, building meaningful products, and never stopping learning.</p>
+          <p class="muted">20 YEARS OLD · SOFTWARE ENGINEERING · ALWAYS LEARNING</p>
+        </div>
+      </div>
+      <div class="journey">
+        <div class="journey-intro"><span class="mono tiny-label">THE JOURNEY SO FAR</span>
+          <p>Every year added a new layer to the way I think, build, and solve.</p>
+        </div>
+        <article class="journey-row">
+          <div class="journey-year">2024</div>
+          <div>
+            <h3>Learning to build for the web.</h3>
+            <p>Started my coding journey, focused on frontend web development, and built projects to strengthen my
+              practical knowledge.</p>
+            <div class="tech-line mono">HTML · CSS · JAVASCRIPT · FRONTEND</div>
+          </div><span class="journey-arrow">↗</span>
+        </article>
+        <article class="journey-row">
+          <div class="journey-year">2025</div>
+          <div>
+            <h3>From interfaces to full-stack thinking.</h3>
+            <p>Moved into backend development and completed my MERN stack learning journey. Expanded into TypeScript,
+              Next.js, PostgreSQL, Docker, CI/CD, cloud technologies, APIs, authentication, and system design.</p>
+            <div class="tech-line mono">MERN · TYPESCRIPT · POSTGRESQL · DOCKER · SYSTEM DESIGN</div>
+          </div><span class="journey-arrow">↗</span>
+        </article>
+        <article class="journey-row">
+          <div class="journey-year">2026</div>
+          <div>
+            <h3>Exploring intelligent systems.</h3>
+            <p>Expanded my interests into AI and machine learning, exploring LLMs, prompt engineering, vector databases,
+              RAG, LangChain, LangGraph, Python, NumPy, Pandas, and PyTorch.</p>
+            <div class="tech-line mono">PYTHON · AI / ML · LLMs · RAG · LANGCHAIN · LANGGRAPH</div>
+          </div><span class="journey-arrow">↗</span>
+        </article>
+      </div>
+    </section>
 
-        <!-- =================================================
-            NAVIGATION
-        ================================================== -->
+    <section class="section experience-section section-dark" id="experience">
+      <div class="section-label"><span>02 / EXPERIENCE</span><span>BUILDING · TEACHING · GROWING</span></div>
+      <h2 class="display-heading">Experience shaped<br>by <em>building and teaching.</em></h2>
+      <div class="experience-list">
+        <article class="experience-item">
+          <div class="exp-no mono">01</div>
+          <div class="exp-role">
+            <h3>Instructor</h3>
+            <p>Job Bangla <span>· Remote</span></p>
+          </div>
+          <div class="exp-meta mono"><span>SEP 2026 — PRESENT</span><span>DHAKA, BANGLADESH</span></div><span
+            class="exp-mark">↗</span>
+        </article>
+        <article class="experience-item">
+          <div class="exp-no mono">02</div>
+          <div class="exp-role">
+            <h3>Software Engineer</h3>
+            <p>Britto Soft <span>· Hybrid</span></p>
+          </div>
+          <div class="exp-meta mono"><span>OCT 2026 — DEC 2026</span><span>RANGPUR, BANGLADESH</span></div><span
+            class="exp-mark">↗</span>
+        </article>
+        <article class="experience-item">
+          <div class="exp-no mono">03</div>
+          <div class="exp-role">
+            <h3>Frontend Developer &amp; UI/UX Designer</h3>
+            <p>Britto Soft <span>· Hybrid</span></p>
+          </div>
+          <div class="exp-meta mono"><span>OCT 2025 — OCT 2026</span><span>RANGPUR, BANGLADESH</span></div><span
+            class="exp-mark">↗</span>
+        </article>
+        <article class="experience-item">
+          <div class="exp-no mono">04</div>
+          <div class="exp-role">
+            <h3>Frontend Web Developer — Intern</h3>
+            <p>SoftCode Loop <span>· On-site</span></p>
+          </div>
+          <div class="exp-meta mono"><span>APR 2025 — SEP 2025</span><span>RANGPUR, BANGLADESH</span></div><span
+            class="exp-mark">↗</span>
+        </article>
+        <article class="experience-item">
+          <div class="exp-no mono">05</div>
+          <div class="exp-role">
+            <h3>Frontend Web Developer — Intern</h3>
+            <p>Inspired Digital <span>· On-site</span></p>
+          </div>
+          <div class="exp-meta mono"><span>JAN 2025 — MAR 2025</span><span>RANGPUR, BANGLADESH</span></div><span
+            class="exp-mark">↗</span>
+        </article>
+      </div>
+      <div class="mentor-block" id="mentorship">
+        <div><span class="mono tiny-label">03 / MENTORSHIP</span>
+          <h3>Knowledge becomes<br>valuable when shared.</h3>
+          <p>Assistant Mentor · Inspired IT<br>Rangpur, Bangladesh · On-site<br>March 2025 — October 2026</p>
+          <p class="mentor-desc">Mentored students through hands-on sessions, helping them build strong foundations in
+            web development and practical problem-solving skills.</p>
+        </div>
+        <div class="mentor-number"><strong>130<span>+</span></strong><span class="mono">STUDENTS MENTORED</span></div>
+      </div>
+    </section>
 
-        <nav class="nav">
-            <a href="/" class="nav-name">ADDRO.</a>
-            <div class="nav-right">
-                <div class="nav-status">
-                    <span class="status-dot"></span>
-                    Available for work
-                </div>
-                <a href="/assets/addro-resume.pdf" class="resume-btn magnetic" download data-cursor="DOWNLOAD">
-                    Download Resume
-                </a>
-            </div>
-        </nav>
+    <section class="section expertise-section" id="expertise">
+      <div class="section-label"><span>04 / EXPERTISE</span><span>TOOLS · TECHNOLOGIES · DISCIPLINES</span></div>
+      <h2 class="display-heading">An evolving<br>engineering <em>toolkit.</em></h2>
+      <p class="section-intro">A continuously evolving collection of technologies and concepts I use, understand, and
+        explore to build modern software.</p>
+      <div class="expertise-list" id="expertise-list">
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="true"><span
+              class="skill-number mono">01</span><span class="skill-title">Frontend Engineering</span><span
+              class="skill-count mono">26+ ITEMS</span><span class="skill-plus">−</span></button>
+          <div class="skill-content">
+            <p>HTML, CSS, Bootstrap, JavaScript, React.js, shadcn/ui, DaisyUI, Tailwind CSS, TypeScript, Next.js, GSAP,
+              Anime.js, Lenis, Locomotive Scroll, Barba.js, Redux, NextAuth.js, TanStack Query, Howler.js, Zustand,
+              Responsive Web Design, SEO, Accessibility, Frontend Deployment, Vercel, Netlify, Cloudflare.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">02</span><span class="skill-title">Backend Engineering</span><span
+              class="skill-count mono">25+ ITEMS</span><span class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>Node.js, Express.js, TypeScript, REST API Development, GraphQL, WebSockets, Socket.io, Firebase,
+              Appwrite, Supabase, JWT, OAuth 2.0, Authentication &amp; Authorization, RBAC, Session Management, Rate
+              Limiting, CORS, Helmet.js, API Security, Input Validation, Password Hashing, bcrypt, Argon2, MVC
+              Architecture, Clean Architecture, Microservices, Serverless Architecture.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">03</span><span class="skill-title">Database &amp; Data Management</span><span
+              class="skill-count mono">18+ ITEMS</span><span class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>PostgreSQL, MySQL, MongoDB, Firebase Firestore, Redis, SQLite, Prisma, Drizzle ORM, Mongoose, Sequelize,
+              Database Design, Database Normalization, Database Migration, Database Indexing, Query Optimization,
+              Database Backup &amp; Recovery.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">04</span><span class="skill-title">Caching &amp; Message Queues</span><span
+              class="skill-count mono">06 ITEMS</span><span class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>Redis, BullMQ, RabbitMQ, Apache Kafka, Background Jobs, Event-Driven Architecture.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">05</span><span class="skill-title">Testing &amp; Quality Assurance</span><span
+              class="skill-count mono">17+ ITEMS</span><span class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>Jest, Vitest, Mocha, Supertest, Playwright, Cypress, Selenium, Postman, Insomnia, Bruno, Unit Testing,
+              Integration Testing, End-to-End Testing, API Testing, ESLint, Prettier, Husky.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">06</span><span class="skill-title">Deployment &amp; DevOps</span><span
+              class="skill-count mono">25+ ITEMS</span><span class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>Docker, Docker Compose, GitHub Actions, GitLab CI/CD, Jenkins, AWS, Google Cloud Platform, Microsoft
+              Azure, DigitalOcean, Vercel, Netlify, Railway, Render, Linux, Bash Scripting, Nginx, Apache, PM2, CI/CD
+              Pipelines, SSH, Domain &amp; DNS Management, SSL/TLS, Terraform, Infrastructure as Code.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">07</span><span class="skill-title">Monitoring &amp; Observability</span><span
+              class="skill-count mono">15+ ITEMS</span><span class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>Sentry, Datadog, New Relic, Winston, Pino, Morgan, Prometheus, Grafana, AWS CloudWatch, OpenTelemetry,
+              Application Monitoring, Error Tracking, Log Management, Distributed Tracing, Performance Monitoring,
+              Health Checks, Uptime Monitoring.</p>
+          </div>
+        </article>
+        <article class="skill-group"><button class="skill-toggle" aria-expanded="false"><span
+              class="skill-number mono">08</span><span class="skill-title">Software Engineering &amp;
+              Architecture</span><span class="skill-count mono">15+ ITEMS</span><span
+              class="skill-plus">+</span></button>
+          <div class="skill-content">
+            <p>Git, GitHub, Data Structures &amp; Algorithms, System Design, Software Design Patterns, Clean Code, SOLID
+              Principles, Monolithic Architecture, Microservices Architecture, Scalable System Design, API
+              Documentation, Swagger/OpenAPI, Performance Optimization, Security Best Practices.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-        <!-- =================================================
-            HERO
-        ================================================== -->
+    <section class="section projects-section section-dark" id="projects">
+      <div class="section-label"><span>05 / SELECTED WORK</span><span>PROJECT ARCHIVE / 2027</span></div>
+      <h2 class="display-heading">Things I've built.<br>Things I'm <em>building.</em></h2>
+      <p class="section-intro">A selection of projects that reflect my approach to engineering, problem-solving, and
+        product development.</p>
+      <div class="project-placeholder"><span class="mono">PROJECT ARCHIVE / TO BE UPDATED</span>
+        <div class="placeholder-art"><span>WORK<br>IN<br>PROGRESS</span><i></i><b></b></div>
+        <div class="placeholder-bottom">
+          <h3>Selected work is on its way.</h3>
+          <p>Project details, screenshots, live links, and repositories will be added here. No placeholder project is
+            presented as completed work.</p>
+        </div>
+      </div>
+    </section>
 
-        <section class="hero">
-            <div class="hero-shape shape-blue"></div>
-            <div class="hero-shape shape-red"></div>
-            <div class="hero-shape shape-yellow"></div>
-            <div class="hero-shape shape-cross"></div>
+    <section class="section learning-section" id="learning">
+      <div class="section-label"><span>06 / LEARNING</span><span>EDUCATION &amp; CERTIFICATIONS</span></div>
+      <h2 class="display-heading">Learning is a<br>continuous <em>process.</em></h2>
+      <div class="education-list">
+        <article><span class="mono">01</span>
+          <h3>Web Design (Frontend Development) with WordPress</h3>
+          <p>Inspired IT <b>· COURSE</b></p><time>2024</time>
+        </article>
+        <article><span class="mono">02</span>
+          <h3>Web Design and Development for Freelancing — Level 3</h3>
+          <p>National Skills Development Authority (NSDA) <b>· CERTIFICATION</b></p><time>2025</time>
+        </article>
+        <article><span class="mono">03</span>
+          <h3>Full Stack Development with JavaScript</h3>
+          <p>Ostad <b>· COURSE</b></p><time>2025</time>
+        </article>
+        <article><span class="mono">04</span>
+          <h3>Programming with JavaScript</h3>
+          <p>Meta <b>· COURSE</b></p><time>2026</time>
+        </article>
+        <article><span class="mono">05</span>
+          <h3>Full Stack Development with MERN</h3>
+          <p>Grameenphone Academy <b>· COURSE</b></p><time>2026</time>
+        </article>
+        <article><span class="mono">06</span>
+          <h3>Software Engineer</h3>
+          <p>HackerRank <b>· CERTIFICATION</b></p><time>2026</time>
+        </article>
+        <article><span class="mono">07</span>
+          <h3>Ultimate Foundation on C</h3>
+          <p>Sheryians <b>· COURSE</b></p><time>2026</time>
+        </article>
+      </div>
+    </section>
 
-            <div class="container hero-content">
-                <div class="hero-kicker eyebrow">
-                    Software Engineer / Creative Developer
-                </div>
+    <section class="exploring-section section-dark" id="exploring">
+      <div class="section-label"><span>07 / BEYOND THE STACK</span><span>THE NEXT FRONTIER</span></div>
+      <span class="mono tiny-label">CURRENTLY LEARNING / BUILDING / EXPLORING</span>
+      <h2>Always exploring<br>what comes <em>next.</em></h2>
+      <p>Software engineering never stands still. Neither do I.</p>
+      <div class="explore-words"><span>ARTIFICIAL INTELLIGENCE</span><span>MACHINE
+          LEARNING</span><span>LANGCHAIN</span><span>LANGGRAPH</span><span>LLMs</span><span>RAG</span><span>VECTOR
+          DATABASES</span><span>AI-POWERED APPLICATIONS</span><span>SYSTEM DESIGN</span></div>
+      <p class="explore-note mono">INTERESTS IN PROGRESS — NOT CLAIMS OF EXPERTISE</p>
+    </section>
 
-                <h1 class="hero-title">
-                    <span class="hero-line">MAKE</span>
-                    <span class="hero-line blue">DIGITAL</span>
-                    <span class="hero-line red">THINGS</span>
-                    <span class="hero-line yellow">FUN.</span>
-                </h1>
-
-                <p class="hero-description">
-                    I design and build <strong>digital products</strong>,
-                    websites, applications and experiences
-                    that are useful, expressive and impossible
-                    to forget.
-                </p>
-            </div>
-
-            <div class="hero-footer">
-                <div class="hero-scroll">
-                    <span class="scroll-line"></span>
-                    Scroll to explore
-                </div>
-                <div class="hero-index">01 / 07</div>
-            </div>
-        </section>
-
-        <!-- =================================================
-            MARQUEE
-        ================================================== -->
-
-        <section class="marquee">
-            <div class="marquee-track">
-
-                <div class="marquee-item">
-                    <span>CODE</span>
-                    <span class="marquee-dot"></span>
-                    <span>DESIGN</span>
-                    <span class="marquee-dot"></span>
-                    <span>BUILD</span>
-                    <span class="marquee-dot"></span>
-                    <span>REPEAT</span>
-                    <span class="marquee-dot"></span>
-                </div>
-
-                <div class="marquee-item">
-                    <span>CODE</span>
-                    <span class="marquee-dot"></span>
-                    <span>DESIGN</span>
-                    <span class="marquee-dot"></span>
-                    <span>BUILD</span>
-                    <span class="marquee-dot"></span>
-                    <span>REPEAT</span>
-                    <span class="marquee-dot"></span>
-                </div>
-
-                <div class="marquee-item">
-                    <span>CODE</span>
-                    <span class="marquee-dot"></span>
-                    <span>DESIGN</span>
-                    <span class="marquee-dot"></span>
-                    <span>BUILD</span>
-                    <span class="marquee-dot"></span>
-                    <span>REPEAT</span>
-                    <span class="marquee-dot"></span>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- =================================================
-            ABOUT
-        ================================================== -->
-
-        <section class="about">
-            <div class="container">
-                <div class="about-grid">
-                    <div>
-                        <span class="eyebrow about-label">02 — About me</span>
-                    </div>
-                    <div>
-                        <div class="about-statement">
-                            I'm a
-                            <span class="blue">software engineer</span>
-                            who loves turning complicated ideas
-                            into <span class="red">simple</span>
-                            and <span class="outline">memorable</span>
-                            digital experiences.
-                        </div>
-                        <div class="about-note">
-                            <p class="about-note-text">
-                                From interfaces and websites to
-                                SaaS platforms and experimental
-                                digital products, I like working
-                                where engineering meets creativity.
-                            </p>
-                            <div class="about-big-number">02</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================
-            SKILLS
-        ================================================== -->
-
-        <section class="skills">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">03 — Things I make</span>
-                    <h2>Skills</h2>
-                </div>
-                <div class="skills-list">
-                    <div class="skill" data-cursor="EXPLORE">
-                        <span class="skill-name">UI / UX Design</span>
-                        <span class="skill-number">01</span>
-                    </div>
-                    <div class="skill" data-cursor="EXPLORE">
-                        <span class="skill-name">Web Development</span>
-                        <span class="skill-number">02</span>
-                    </div>
-                    <div class="skill" data-cursor="EXPLORE">
-                        <span class="skill-name">React / Next.js</span>
-                        <span class="skill-number">03</span>
-                    </div>
-                    <div class="skill" data-cursor="EXPLORE">
-                        <span class="skill-name">Node / Backend</span>
-                        <span class="skill-number">04</span>
-                    </div>
-                    <div class="skill" data-cursor="EXPLORE">
-                        <span class="skill-name">SaaS Development</span>
-                        <span class="skill-number">05</span>
-                    </div>
-                    <div class="skill" data-cursor="EXPLORE">
-                        <span class="skill-name">AI / Automation</span>
-                        <span class="skill-number">06</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================
-            GIANT STATEMENT
-        ================================================== -->
-
-        <section class="statement">
-            <div class="statement-word" data-speed="0.8">CODE.</div>
-            <div class="statement-word" data-speed="1.2">DESIGN.</div>
-            <div class="statement-word" data-speed="0.7">BUILD.</div>
-            <div class="statement-word" data-speed="1.3">BREAK.</div>
-            <div class="statement-word" data-speed="0.9">FIX.</div>
-            <div class="statement-word" data-speed="1.15">REPEAT.</div>
-        </section>
-
-        <!-- =================================================
-            PROJECTS
-        ================================================== -->
-
-        <section class="projects">
-
-            <!-- PROJECT INTRO -->
-            <div class="projects-intro">
-                <div>
-                    <span class="eyebrow">04 — Selected work</span>
-                </div>
-                <h2>
-                    Selected
-                    <br>
-                    <span>Projects.</span>
-                </h2>
-                <div class="projects-intro-bottom">
-                    <p class="projects-intro-description">
-                        A collection of products, interfaces,
-                        websites and experiments I've designed
-                        and built.
-                    </p>
-                    <div class="project-count">04</div>
-                </div>
-            </div>
-
-            <!-- HORIZONTAL PROJECTS -->
-            <div class="horizontal-projects">
-                <div class="projects-track">
-
-                    <!-- PROJECT 01 -->
-                    <article class="project-card" data-cursor="VIEW">
-                        <div class="project-sticker">
-                            MADE WITH<br>
-                            CODE + CHAOS
-                        </div>
-                        <div class="project-image">
-                            <img
-                                src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1800&q=85"
-                                alt="SaaS platform project dashboard interface"
-                                loading="lazy"
-                            >
-                        </div>
-                        <div class="project-meta">
-                            <div>
-                                <h3 class="project-title">
-                                    SaaS<br>
-                                    Platform
-                                </h3>
-                                <a href="#" class="project-link">View project →</a>
-                            </div>
-                            <span class="project-type">Product / SaaS</span>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 02 -->
-                    <article class="project-card" data-cursor="VIEW">
-                        <div class="project-sticker">
-                            100%<br>
-                            REAL CODE
-                        </div>
-                        <div class="project-image">
-                            <img
-                                src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1800&q=85"
-                                alt="Digital product design showing UI components"
-                                loading="lazy"
-                            >
-                        </div>
-                        <div class="project-meta">
-                            <div>
-                                <h3 class="project-title">
-                                    Digital<br>
-                                    Product
-                                </h3>
-                                <a href="#" class="project-link">View project →</a>
-                            </div>
-                            <span class="project-type">UI / UX</span>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 03 -->
-                    <article class="project-card" data-cursor="VIEW">
-                        <div class="project-sticker">
-                            PROBABLY<br>
-                            FIXED AT 3AM
-                        </div>
-                        <div class="project-image">
-                            <img
-                                src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1800&q=85"
-                                alt="Creative website design with colorful elements"
-                                loading="lazy"
-                            >
-                        </div>
-                        <div class="project-meta">
-                            <div>
-                                <h3 class="project-title">
-                                    Creative<br>
-                                    Website
-                                </h3>
-                                <a href="#" class="project-link">View project →</a>
-                            </div>
-                            <span class="project-type">Web / Motion</span>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 04 -->
-                    <article class="project-card" data-cursor="VIEW">
-                        <div class="project-sticker">
-                            NO TEMPLATE<br>
-                            USED
-                        </div>
-                        <div class="project-image">
-                            <img
-                                src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=1800&q=85"
-                                alt="Mobile app interface showing user experience"
-                                loading="lazy"
-                            >
-                        </div>
-                        <div class="project-meta">
-                            <div>
-                                <h3 class="project-title">
-                                    Mobile<br>
-                                    Experience
-                                </h3>
-                                <a href="#" class="project-link">View project →</a>
-                            </div>
-                            <span class="project-type">Mobile / App</span>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- =================================================
-            VISUAL PLAYGROUND
-        ================================================== -->
-
-        <section class="board-section">
-            <div class="board-heading">
-                <span class="eyebrow">05 — Visual Playground</span>
-                <h2>
-                    Messy.<br>
-                    <span>On purpose.</span>
-                </h2>
-                <p class="board-instruction">Drag everything. Break the layout.</p>
-            </div>
-
-            <div class="board">
-                <div class="board-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
-                        alt="Abstract visual design board element"
-                        loading="lazy"
-                    >
-                </div>
-                <div class="board-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1000&q=85"
-                        alt="Creative visual playground element"
-                        loading="lazy"
-                    >
-                </div>
-                <div class="board-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=85"
-                        alt="Visual design inspiration board"
-                        loading="lazy"
-                    >
-                </div>
-                <div class="board-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1000&q=85"
-                        alt="Creative visual element for playground"
-                        loading="lazy"
-                    >
-                </div>
-                <div class="board-card">
-                    <img
-                        src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=85"
-                        alt="Visual design composition"
-                        loading="lazy"
-                    >
-                </div>
-
-                <div class="board-sticker one">DRAG ME →</div>
-                <div class="board-sticker two">NO GRID.<br>NO RULES.</div>
-            </div>
-        </section>
-
-        <!-- =================================================
-            PHILOSOPHY
-        ================================================== -->
-
-        <section class="philosophy">
-            <div class="philosophy-label eyebrow">06 — Philosophy</div>
-            <div class="philosophy-text">
-                <span>SIMPLE</span>
-                <br>
-                <span>IS</span>
-                <br>
-                <span>HARD</span>
-                <br>
-                <span>WORK.</span>
-            </div>
-        </section>
-
-        <!-- =================================================
-            CONTACT
-        ================================================== -->
-
-        <section class="contact">
-            <div class="contact-circle"></div>
-            <div class="contact-cross"></div>
-
-            <div class="contact-inner">
-                <div class="contact-top">
-                    <span class="eyebrow contact-label">07 — Let's make something</span>
-                </div>
-
-                <h2 class="contact-title">
-                    <span>HAVE</span>
-                    <span class="red">A GOOD</span>
-                    <span class="yellow">IDEA?</span>
-                </h2>
-
-                <div class="contact-bottom">
-                    <div class="socials">
-                        <a
-                            href="https://www.linkedin.com/in/adnan-hossain-addro"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="social-link linkedin"
-                            data-cursor="OPEN"
-                        >
-                            LinkedIn ↗
-                        </a>
-                        <a
-                            href="https://www.instagram.com/adnanh.addro"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="social-link instagram"
-                            data-cursor="OPEN"
-                        >
-                            Instagram ↗
-                        </a>
-                        <a
-                            href="https://x.com/addro23"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="social-link x"
-                            data-cursor="OPEN"
-                        >
-                            X / Twitter ↗
-                        </a>
-                    </div>
-
-                    <p class="contact-copy">
-                        Got a product idea?
-                        Need a website?
-                        Building something weird?
-                        <br><br>
-                        Let's turn it into something
-                        people actually want to use.
-                        <br><br>
-                        Created with lots of fun and coffee...
-                    </p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- =====================================================
-        LIBRARIES
-    ====================================================== -->
-
-    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Draggable.min.js"></script>
-
-    <!-- =====================================================
-        JAVASCRIPT
-    ====================================================== -->
-    <script src="./script.js"></script>
-
+    <section class="section contact-section" id="contact">
+      <div class="section-label"><span>08 / LET'S CONNECT</span><span>OPEN FOR CONVERSATION</span></div>
+      <h2 class="display-heading">Have an idea?<br>Let's build something<br><em>meaningful.</em></h2>
+      <div class="contact-layout">
+        <div class="contact-aside">
+          <p>I'm always interested in connecting with people, discussing technology, exploring opportunities, and
+            building impactful software.</p>
+          <div class="contact-detail"><span class="mono">EMAIL</span><a
+              href="mailto:adnanhossainaddro@gmail.com">adnanhossainaddro@gmail.com ↗</a></div>
+          <div class="contact-detail"><span class="mono">LINKEDIN</span><a
+              href="https://linkedin.com/in/adnan-hossain-addro" data-placeholder-link>in/adnan-hossain-addro ↗</a>
+          </div>
+          <div class="contact-detail"><span class="mono">GITHUB</span><a href="https://github.com/adnanhaddro"
+              data-placeholder-link>adnanhaddro ↗</a></div>
+          <div class="contact-detail"><span class="mono">X (Twitter)</span><a href="https://x.com/addro23"
+              data-placeholder-link>addro23 ↗</a></div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate><label for="name">01 / YOUR NAME</label><input id="name"
+            name="name" autocomplete="name" required placeholder="Name"><label for="email">02 / EMAIL
+            ADDRESS</label><input id="email" name="email" type="email" autocomplete="email" required
+            placeholder="name@example.com"><label for="subject">03 / SUBJECT</label><input id="subject" name="subject"
+            required placeholder="What would you like to discuss?"><label for="message">04 / MESSAGE</label><textarea
+            id="message" name="message" rows="4" required placeholder="Tell me a little about it..."></textarea><button
+            class="button button-dark" type="submit">SEND MESSAGE <span>↗</span></button>
+          <p class="form-note" id="form-note" role="status">Form integration is not configured yet. Your message will
+            not be sent.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer section-dark">
+    <div class="footer-top"><a class="footer-name" href="#home">ADNAN HOSSAIN ADDRO<span>®</span></a><a
+        class="back-top mono" href="#home">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom">
+      <p>Designed with curiosity.<br>Engineered with intention.</p>
+      <div class="footer-links"><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a
+          href="#projects">WORK</a><a href="#contact">CONTACT</a></div><span class="mono">© <span id="year"></span>
+        ADDRO. ALL RIGHTS RESERVED.</span>
+    </div>
+  </footer>
+  <div class="cursor" aria-hidden="true"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="/assets/js/navigation.js"></script>
+  <script src="/assets/js/interactions.js"></script>
+  <script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/main.js"></script>
 </body>
+
 </html>
